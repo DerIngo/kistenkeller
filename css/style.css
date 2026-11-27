@@ -1,0 +1,44 @@
+/* Kistenkeller – page chrome. Everything inside the game is drawn on the canvas. */
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #05040a;
+  overflow: hidden;
+}
+
+#stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+#game {
+  display: block;
+  /* Crisp pixel scaling in every browser. */
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  outline: none;
+  box-shadow: 0 0 0 2px #1a1526, 0 0 40px rgba(0, 0, 0, 0.8);
+  touch-action: none;
+}
+
+#game[hidden] {
+  display: none;
+}
+
+#status,
+.error {
+  color: #8f80b8;
+  font: 16px/1.4 monospace;
+  text-align: center;
+  padding: 1rem;
+}
+
+#status.error,
+.error {
+  color: #e8563e;
+}

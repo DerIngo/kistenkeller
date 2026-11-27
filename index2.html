@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kistenkeller – Spiel &amp; Projekt</title>
+  <meta name="description" content="Dein Eingang in den Kistenkeller: zum Sokoban-Spiel, zum Prompt und zur Projektdokumentation.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <style>
+    * { box-sizing: border-box; }
+
+    html {
+      min-height: 100%;
+      background: #05040a;
+      color: #e8e0f8;
+      font: 16px/1.5 monospace;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      padding: 32px 16px;
+      display: grid;
+      place-items: center;
+    }
+
+    .hall {
+      width: min(100%, 960px);
+      padding: 56px 24px 32px;
+      border: 2px solid #30263f;
+      background:
+        radial-gradient(ellipse at 50% 0, #30203966, transparent 70%),
+        repeating-linear-gradient(0deg, transparent 0 46px, #1a152633 46px 48px),
+        #0b0a12;
+      box-shadow: 0 0 0 2px #1a1526, 0 0 40px #000c;
+      text-align: center;
+    }
+
+    h1 { margin: 0; line-height: 1; }
+
+    .logo {
+      display: block;
+      width: min(100%, 640px);
+      height: auto;
+      margin: 0 auto;
+      image-rendering: pixelated;
+    }
+
+    .subtitle { margin: 20px 0 32px; color: #8f80b8; }
+
+    nav {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 12px;
+      border: 2px solid #5a4d78;
+      background: #15101f;
+      box-shadow: inset 0 0 0 2px #241c33, 4px 4px 0 #0008;
+    }
+
+    ul { margin: 0; padding: 0; list-style: none; }
+    li + li { margin-top: 8px; }
+
+    a {
+      position: relative;
+      display: block;
+      padding: 16px 28px;
+      border: 2px solid transparent;
+      color: #e8e0f8;
+      text-decoration: none;
+    }
+
+    .label { display: block; font-size: 20px; font-weight: bold; }
+    .description { display: block; margin-top: 4px; color: #8f80b8; font-size: 13px; }
+    .play .label { color: #f2c14e; }
+
+    a:hover,
+    a:focus-visible {
+      outline: 2px solid #f2c14e;
+      outline-offset: -2px;
+      background: #251b32;
+    }
+
+    a:hover .label,
+    a:focus-visible .label { color: #fff0a0; }
+
+    a:hover::before,
+    a:focus-visible::before {
+      content: "▶";
+      position: absolute;
+      left: 10px;
+      top: 18px;
+      color: #f2c14e;
+      font-size: 14px;
+    }
+
+    footer { margin-top: 28px; color: #8f80b8; font-size: 12px; }
+    kbd { padding: 2px 5px; border: 1px solid #5a4d78; color: #e8e0f8; font: inherit; }
+
+    @media (max-width: 480px) {
+      .hall { padding: 32px 12px 24px; }
+      .subtitle { font-size: 13px; }
+      nav { padding: 8px; }
+      .label { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="hall">
+    <header>
+      <h1><img class="logo" src="assets/sprites/logo.png" alt="Kistenkeller"></h1>
+      <p class="subtitle">Ein Sokoban-Abenteuer in der Tiefe</p>
+    </header>
+
+    <nav aria-label="Spiel und Projekt">
+      <ul>
+        <li>
+          <a class="play" href="index.html">
+            <span class="label">Spiel starten</span>
+            <span class="description">index.html · Ab in den Kistenkeller</span>
+          </a>
+        </li>
+        <li>
+          <a href="PROMPT.md">
+            <span class="label">Prompt</span>
+            <span class="description">PROMPT.md · Die Idee hinter dem Spiel</span>
+          </a>
+        </li>
+        <li>
+          <a href="README.md">
+            <span class="label">Dokumentation</span>
+            <span class="description">README.md · Alles zum Projekt</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <footer>Mit Maus oder Touch wählen · <kbd>Tab</kbd> wechseln · <kbd>Enter</kbd> öffnen</footer>
+  </main>
+</body>
+</html>

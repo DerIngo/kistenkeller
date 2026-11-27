@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kistenkeller – Ein Sokoban-Abenteuer</title>
+  <meta name="description" content="Retro-Sokoban im Browser: Schiebe alle Kisten auf die Runen.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="stage">
+    <canvas id="game" width="480" height="270" tabindex="0" hidden aria-label="Kistenkeller Spielfeld"></canvas>
+    <p id="status">Lade …</p>
+    <noscript><p class="error">Dieses Spiel benötigt JavaScript.</p></noscript>
+  </main>
+
+  <!--
+    Classic scripts (no ES modules) so the game also runs from file://.
+    Order matters: each module registers itself on window.Sokoban.
+  -->
+  <script src="js/core/namespace.js"></script>
+  <script src="js/core/config.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/levels/levelData.js"></script>
+  <script src="js/levels/levelParser.js"></script>
+  <script src="js/levels/levelManager.js"></script>
+  <script src="js/game/sokobanGame.js"></script>
+  <script src="js/input/inputManager.js"></script>
+  <script src="js/audio/sound.js"></script>
+  <script src="js/render/assets.js"></script>
+  <script src="js/render/bitmapFont.js"></script>
+  <script src="js/render/uiKit.js"></script>
+  <script src="js/render/levelRenderer.js"></script>
+  <script src="js/ui/screenManager.js"></script>
+  <script src="js/ui/backdrop.js"></script>
+  <script src="js/ui/screens/titleScreen.js"></script>
+  <script src="js/ui/screens/levelSelectScreen.js"></script>
+  <script src="js/ui/screens/playScreen.js"></script>
+  <script src="js/ui/screens/overlays.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
